@@ -22,9 +22,10 @@ do not establish real-money trading performance.
 
 The existing configuration contains absolute `D:/tradox` paths, including the
 backend environment-file path. For the current setup, clone to `D:\tradox`.
-Other locations require reviewing path settings before running. Private data,
-trained weights and broker sessions are intentionally excluded from this repo.
-Restoring or generating those local artifacts is required for full forecasts.
+Other locations require reviewing path settings before running. Current local
+model weights and historical feature data are included, together with market
+and forecast-audit CSV snapshots. Credentials and raw account databases remain
+excluded. See [shared artifacts](docs/ARTIFACTS.md) for provenance and limitations.
 
 ```powershell
 cd D:\tradox
@@ -35,6 +36,17 @@ Copy-Item .env.example .env
 
 Fill in your own credentials locally. Keep the existing dependency constraints,
 especially `numpy<2`; do not upgrade packages just to run this snapshot.
+
+Before starting the backend, optionally restore the shared historical candles
+and forecast audits into fresh local databases:
+
+```powershell
+.\.venv\Scripts\python.exe backend\scripts\restore_shared_snapshot.py
+```
+
+The restore verifies artifact checksums and leaves existing nonempty tables
+untouched. This loads historical records, not current market data. Broker
+authentication and a fresh data refresh are still needed for current sessions.
 
 Backend terminal:
 
@@ -60,8 +72,9 @@ review their prerequisites before running a full-universe refresh.
 ## Private and generated artifacts
 
 Do not commit populated environment files, provider/broker tokens, Telegram
-sessions, SQLite databases, market datasets, model weights, experiment runs,
-logs, recordings, or dependency/build folders. `.gitignore` excludes these.
+sessions, raw SQLite databases, private portfolio/chat data, model archives,
+full experiment runs, logs, recordings, or dependency/build folders. `.gitignore`
+allows only the reviewed models, feature files, CSV snapshots and backtest JSONs.
 The launch intro video is also excluded; restore
 `frontend/public/intro/tradox-intro.mp4` locally if that optional asset is needed.
 The frontend audio-worklet JavaScript is source code and is included.

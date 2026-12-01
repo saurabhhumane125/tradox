@@ -1,0 +1,5 @@
+# Preserve exact bytes for the artifact manifest's cross-platform SHA-256 hashes.
+/models/** -text
+/data/** -text
+/backtests/** -text
+/mlflow/summary/** -text

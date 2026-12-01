@@ -1,0 +1,107 @@
+{
+  "request": {
+    "symbol": "HDFCBANK",
+    "timeframe": "day",
+    "lookback_rows": 400
+  },
+  "result": {
+    "symbol": "HDFCBANK",
+    "timeframe": "day",
+    "summary": {
+      "trades": 7,
+      "net_pnl": 39.07,
+      "win_rate": 0.4286,
+      "profit_factor": 1.0267,
+      "avg_trade": 5.58
+    },
+    "trades": [
+      {
+        "symbol": "HDFCBANK",
+        "qty": 13,
+        "entry_price": 756.5781,
+        "exit_price": 815.69195,
+        "entry_time": "2026-03-27 00:00:00",
+        "exit_time": "2026-04-08 00:00:00",
+        "gross_pnl": 768.4800500000009,
+        "net_pnl": 741.7867585164524,
+        "fees": 26.6932914835485,
+        "reason": "target"
+      },
+      {
+        "symbol": "HDFCBANK",
+        "qty": 12,
+        "entry_price": 795.09735,
+        "exit_price": 750.074775,
+        "entry_time": "2026-04-13 00:00:00",
+        "exit_time": "2026-05-12 00:00:00",
+        "gross_pnl": -540.2708999999995,
+        "net_pnl": -566.4965517513825,
+        "fees": 26.225651751383,
+        "reason": "stop_loss"
+      },
+      {
+        "symbol": "HDFCBANK",
+        "qty": 13,
+        "entry_price": 738.719175,
+        "exit_price": 772.0637750000001,
+        "entry_time": "2026-06-09 00:00:00",
+        "exit_time": "2026-06-12 00:00:00",
+        "gross_pnl": 433.47980000000166,
+        "net_pnl": 406.9519565905334,
+        "fees": 26.52784340946825,
+        "reason": "target"
+      },
+      {
+        "symbol": "HDFCBANK",
+        "qty": 13,
+        "entry_price": 731.3655,
+        "exit_price": 710.6445,
+        "entry_time": "2026-08-10 00:00:00",
+        "exit_time": "2026-08-27 00:00:00",
+        "gross_pnl": -269.37300000000005,
+        "net_pnl": -295.6679273922351,
+        "fees": 26.294927392235003,
+        "reason": "stop_loss"
+      },
+      {
+        "symbol": "HDFCBANK",
+        "qty": 13,
+        "entry_price": 720.6601499999999,
+        "exit_price": 700.4496,
+        "entry_time": "2026-08-28 00:00:00",
+        "exit_time": "2026-09-02 00:00:00",
+        "gross_pnl": -262.7371499999987,
+        "net_pnl": -288.9934159866067,
+        "fees": 26.256265986608,
+        "reason": "stop_loss"
+      },
+      {
+        "symbol": "HDFCBANK",
+        "qty": 14,
+        "entry_price": 707.0033249999999,
+        "exit_price": 686.7564500000001,
+        "entry_time": "2026-09-03 00:00:00",
+        "exit_time": "2026-09-09 00:00:00",
+        "gross_pnl": -283.45624999999745,
+        "net_pnl": -309.86092213641047,
+        "fees": 26.404672136412998,
+        "reason": "stop_loss"
+      },
+      {
+        "symbol": "HDFCBANK",
+        "qty": 14,
+        "entry_price": 694.1469,
+        "exit_price": 721.1392500000001,
+        "entry_time": "2026-09-10 00:00:00",
+        "exit_time": "2026-09-16 00:00:00",
+        "gross_pnl": 377.8929000000014,
+        "net_pnl": 351.34781057135643,
+        "fees": 26.545089428645,
+        "reason": "target"
+      }
+    ],
+    "final_cash": 99869.03,
+    "final_equity": 99869.03
+  },
+  "generated_at": "2026-09-30T02:09:41.400349"
+}

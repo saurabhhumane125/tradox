@@ -1,0 +1,95 @@
+{
+  "request": {
+    "symbol": "TCS",
+    "timeframe": "day",
+    "lookback_rows": 400
+  },
+  "result": {
+    "symbol": "TCS",
+    "timeframe": "day",
+    "summary": {
+      "trades": 6,
+      "net_pnl": 375.95,
+      "win_rate": 0.5,
+      "profit_factor": 1.268,
+      "avg_trade": 62.66
+    },
+    "trades": [
+      {
+        "symbol": "TCS",
+        "qty": 4,
+        "entry_price": 2357.178,
+        "exit_price": 2538.5301000000004,
+        "entry_time": "2026-03-19 00:00:00",
+        "exit_time": "2026-04-07 00:00:00",
+        "gross_pnl": 725.4084000000021,
+        "net_pnl": 698.846341538118,
+        "fees": 26.562058461883996,
+        "reason": "target"
+      },
+      {
+        "symbol": "TCS",
+        "qty": 3,
+        "entry_price": 2525.56215,
+        "exit_price": 2395.70155,
+        "entry_time": "2026-04-10 00:00:00",
+        "exit_time": "2026-04-24 00:00:00",
+        "gross_pnl": -389.58179999999993,
+        "net_pnl": -415.2783502974514,
+        "fees": 25.6965502974515,
+        "reason": "stop_loss"
+      },
+      {
+        "symbol": "TCS",
+        "qty": 4,
+        "entry_price": 2301.45015,
+        "exit_price": 2445.67655,
+        "entry_time": "2026-05-12 00:00:00",
+        "exit_time": "2026-06-02 00:00:00",
+        "gross_pnl": 576.9056,
+        "net_pnl": 550.4518867743981,
+        "fees": 26.453713225602,
+        "reason": "target"
+      },
+      {
+        "symbol": "TCS",
+        "qty": 4,
+        "entry_price": 2242.8208499999996,
+        "exit_price": 2123.9375,
+        "entry_time": "2026-06-03 00:00:00",
+        "exit_time": "2026-06-19 00:00:00",
+        "gross_pnl": -475.53339999999844,
+        "net_pnl": -501.61169523249845,
+        "fees": 26.078295232500004,
+        "reason": "stop_loss"
+      },
+      {
+        "symbol": "TCS",
+        "qty": 4,
+        "entry_price": 2060.6297999999997,
+        "exit_price": 2199.4997,
+        "entry_time": "2026-06-23 00:00:00",
+        "exit_time": "2026-07-14 00:00:00",
+        "gross_pnl": 555.4796000000006,
+        "net_pnl": 529.3131357700526,
+        "fees": 26.166464229947998,
+        "reason": "target"
+      },
+      {
+        "symbol": "TCS",
+        "qty": 4,
+        "entry_price": 2426.9128499999997,
+        "exit_price": 2312.0434,
+        "entry_time": "2026-08-10 00:00:00",
+        "exit_time": "2026-08-17 00:00:00",
+        "gross_pnl": -459.47779999999875,
+        "net_pnl": -485.77558472085474,
+        "fees": 26.297784720856,
+        "reason": "stop_loss"
+      }
+    ],
+    "final_cash": 100230.54,
+    "final_equity": 100230.54
+  },
+  "generated_at": "2026-09-30T02:10:37.896324"
+}

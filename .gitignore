@@ -32,12 +32,12 @@ coverage/
 .vercel/
 
 # Local market data, accounts, training and experiment artifacts
-data/
-models/
+/data/*
+/models/*
 mlruns/
 mlflow/
 logs/
-backtests/
+/backtests/*
 *.db
 *.db-*
 *.sqlite*
@@ -70,3 +70,31 @@ Thumbs.db
 *.log
 *.bak
 *.tmp
+
+# Reviewed, reproducible research artifacts only
+!/models/registry.json
+!/models/*_features.json
+!/models/*_classifier.pkl
+!/models/*_regressor.pkl
+!/models/day_gru.pt
+!/models/day_lstm.pt
+!/models/day_gru.onnx
+!/models/day_gru.onnx.data
+!/data/processed/
+/data/processed/*
+!/data/processed/features/
+!/data/processed/features/*_features.parquet
+!/data/snapshots/
+/data/snapshots/*
+!/data/snapshots/daily_candles.csv
+!/data/snapshots/forecast_audits.csv
+!/data/snapshots/schema.json
+!/data/snapshots/manifest.json
+!/backtests/backtest_*.json
+!/mlflow/
+/mlflow/*
+!/mlflow/summary/
+/mlflow/summary/*
+!/mlflow/summary/runs.csv
+!/mlflow/summary/latest_metrics.csv
+!/mlflow/summary/params.csv

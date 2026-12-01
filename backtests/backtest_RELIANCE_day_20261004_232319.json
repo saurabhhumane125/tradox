@@ -1,0 +1,143 @@
+{
+  "request": {
+    "symbol": "RELIANCE",
+    "timeframe": "day",
+    "lookback_rows": 400
+  },
+  "result": {
+    "symbol": "RELIANCE",
+    "timeframe": "day",
+    "summary": {
+      "trades": 10,
+      "net_pnl": -1195.93,
+      "win_rate": 0.3,
+      "profit_factor": 0.5324,
+      "avg_trade": -119.59
+    },
+    "trades": [
+      {
+        "symbol": "RELIANCE",
+        "qty": 7,
+        "entry_price": 1358.6789999999999,
+        "exit_price": 1423.288,
+        "entry_time": "2026-03-02 00:00:00",
+        "exit_time": "2026-03-09 00:00:00",
+        "gross_pnl": 452.26300000000106,
+        "net_pnl": 425.7566886026411,
+        "fees": 26.506311397359998,
+        "reason": "target"
+      },
+      {
+        "symbol": "RELIANCE",
+        "qty": 7,
+        "entry_price": 1390.8951,
+        "exit_price": 1304.0476500000002,
+        "entry_time": "2026-03-11 00:00:00",
+        "exit_time": "2026-04-06 00:00:00",
+        "gross_pnl": -607.9321499999983,
+        "net_pnl": -634.1949761798687,
+        "fees": 26.2628261798705,
+        "reason": "stop_loss"
+      },
+      {
+        "symbol": "RELIANCE",
+        "qty": 7,
+        "entry_price": 1305.2522999999999,
+        "exit_price": 1388.2055500000001,
+        "entry_time": "2026-04-07 00:00:00",
+        "exit_time": "2026-04-28 00:00:00",
+        "gross_pnl": 580.6727500000018,
+        "net_pnl": 554.2380759130683,
+        "fees": 26.434674086933505,
+        "reason": "target"
+      },
+      {
+        "symbol": "RELIANCE",
+        "qty": 7,
+        "entry_price": 1388.8941,
+        "exit_price": 1335.7318000000002,
+        "entry_time": "2026-05-11 00:00:00",
+        "exit_time": "2026-05-15 00:00:00",
+        "gross_pnl": -372.1360999999981,
+        "net_pnl": -398.46362426364414,
+        "fees": 26.327524263646,
+        "reason": "stop_loss"
+      },
+      {
+        "symbol": "RELIANCE",
+        "qty": 7,
+        "entry_price": 1321.8606,
+        "exit_price": 1262.66835,
+        "entry_time": "2026-05-29 00:00:00",
+        "exit_time": "2026-06-08 00:00:00",
+        "gross_pnl": -414.3457500000004,
+        "net_pnl": -440.5240808906499,
+        "fees": 26.1783308906495,
+        "reason": "stop_loss"
+      },
+      {
+        "symbol": "RELIANCE",
+        "qty": 7,
+        "entry_price": 1269.8346,
+        "exit_price": 1328.1356,
+        "entry_time": "2026-06-09 00:00:00",
+        "exit_time": "2026-06-16 00:00:00",
+        "gross_pnl": 408.1070000000011,
+        "net_pnl": 381.7949869488691,
+        "fees": 26.312013051132,
+        "reason": "target"
+      },
+      {
+        "symbol": "RELIANCE",
+        "qty": 7,
+        "entry_price": 1310.15475,
+        "exit_price": 1267.06615,
+        "entry_time": "2026-06-19 00:00:00",
+        "exit_time": "2026-07-28 00:00:00",
+        "gross_pnl": -301.6201999999987,
+        "net_pnl": -327.8075110663142,
+        "fees": 26.1873110663155,
+        "reason": "stop_loss"
+      },
+      {
+        "symbol": "RELIANCE",
+        "qty": 7,
+        "entry_price": 1291.54545,
+        "exit_price": 1256.8712500000001,
+        "entry_time": "2026-08-04 00:00:00",
+        "exit_time": "2026-09-11 00:00:00",
+        "gross_pnl": -242.7193999999995,
+        "net_pnl": -268.885893386362,
+        "fees": 26.1664933863625,
+        "reason": "stop_loss"
+      },
+      {
+        "symbol": "RELIANCE",
+        "qty": 8,
+        "entry_price": 1235.9176499999999,
+        "exit_price": 1197.0012,
+        "entry_time": "2026-09-15 00:00:00",
+        "exit_time": "2026-09-28 00:00:00",
+        "gross_pnl": -311.3315999999995,
+        "net_pnl": -337.72501776041554,
+        "fees": 26.393417760415996,
+        "reason": "stop_loss"
+      },
+      {
+        "symbol": "RELIANCE",
+        "qty": 8,
+        "entry_price": 1182.591,
+        "exit_price": 1167.11615,
+        "entry_time": "2026-09-29 00:00:00",
+        "exit_time": "2026-10-01 00:00:00",
+        "gross_pnl": -123.79879999999866,
+        "net_pnl": -150.12247561693067,
+        "fees": 26.323675616932,
+        "reason": "end_of_backtest"
+      }
+    ],
+    "final_cash": 98561.34,
+    "final_equity": 98561.34
+  },
+  "generated_at": "2026-10-04T23:23:19.438463"
+}

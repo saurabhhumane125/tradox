@@ -1,0 +1,59 @@
+{
+  "request": {
+    "symbol": "SBIN",
+    "timeframe": "day",
+    "lookback_rows": 400
+  },
+  "result": {
+    "symbol": "SBIN",
+    "timeframe": "day",
+    "summary": {
+      "trades": 3,
+      "net_pnl": 877.63,
+      "win_rate": 0.6667,
+      "profit_factor": 2.8364,
+      "avg_trade": 292.54
+    },
+    "trades": [
+      {
+        "symbol": "SBIN",
+        "qty": 9,
+        "entry_price": 1020.0097499999999,
+        "exit_price": 1107.296075,
+        "entry_time": "2026-03-27 00:00:00",
+        "exit_time": "2026-04-20 00:00:00",
+        "gross_pnl": 785.5769250000003,
+        "net_pnl": 759.0698409576561,
+        "fees": 26.50708404234425,
+        "reason": "target"
+      },
+      {
+        "symbol": "SBIN",
+        "qty": 9,
+        "entry_price": 1019.8096499999999,
+        "exit_price": 969.61495,
+        "entry_time": "2026-05-08 00:00:00",
+        "exit_time": "2026-05-13 00:00:00",
+        "gross_pnl": -451.7522999999991,
+        "net_pnl": -477.8979173935796,
+        "fees": 26.145617393580498,
+        "reason": "stop_loss"
+      },
+      {
+        "symbol": "SBIN",
+        "qty": 10,
+        "entry_price": 963.6816,
+        "exit_price": 1025.98675,
+        "entry_time": "2026-05-15 00:00:00",
+        "exit_time": "2026-06-17 00:00:00",
+        "gross_pnl": 623.0515000000003,
+        "net_pnl": 596.4585940515752,
+        "fees": 26.592905948425003,
+        "reason": "target"
+      }
+    ],
+    "final_cash": 100804.82,
+    "final_equity": 100804.82
+  },
+  "generated_at": "2026-09-30T02:13:55.289051"
+}

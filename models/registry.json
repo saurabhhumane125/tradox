@@ -1,0 +1,95 @@
+{
+  "created_at": "2026-08-02T08:08:59.487611",
+  "timeframes": {
+    "1minute": {
+      "classifier": "D:/tradox/models/1minute_classifier.pkl",
+      "regressor": "D:/tradox/models/1minute_regressor.pkl",
+      "features_file": "D:/tradox/models/1minute_features.json",
+      "clf_metrics": {
+        "accuracy": 0.9339816933638444,
+        "f1_macro": 0.34200306948445525
+      },
+      "reg_metrics": {
+        "mae": 0.0007615979998050627,
+        "rmse": 0.0013885910041219296,
+        "directional_accuracy": 0.5198607932875667
+      },
+      "trained_at": "2026-08-02T08:08:59.487892",
+      "rows_trained_on": 125856,
+      "n_features": 70
+    },
+    "5minute": {
+      "classifier": "D:\\tradox\\models\\5minute_classifier.pkl",
+      "regressor": "D:\\tradox\\models\\5minute_regressor.pkl",
+      "features_file": "D:\\tradox\\models\\5minute_features.json",
+      "clf_metrics": {
+        "accuracy": 0.7618231175882269,
+        "f1_macro": 0.3871451708955305
+      },
+      "reg_metrics": {
+        "mae": 0.001548462287903797,
+        "rmse": 0.0024529952499677946,
+        "directional_accuracy": 0.534076296613802
+      },
+      "trained_at": "2026-08-09T08:05:20.048532",
+      "rows_trained_on": 46656,
+      "n_features": 70,
+      "version": "20260809_080434"
+    },
+    "15minute": {
+      "classifier": "D:\\tradox\\models\\15minute_classifier.pkl",
+      "regressor": "D:\\tradox\\models\\15minute_regressor.pkl",
+      "features_file": "D:\\tradox\\models\\15minute_features.json",
+      "clf_metrics": {
+        "accuracy": 0.42298391336347385,
+        "f1_macro": 0.3711420282030879
+      },
+      "reg_metrics": {
+        "mae": 0.0042154733065319595,
+        "rmse": 0.005977323669947485,
+        "directional_accuracy": 0.5681842077594365
+      },
+      "trained_at": "2026-10-04T17:00:51.830665",
+      "rows_trained_on": 63406,
+      "n_features": 107,
+      "version": "20261004_165728"
+    },
+    "30minute": {
+      "classifier": "D:\\tradox\\models\\30minute_classifier.pkl",
+      "regressor": "D:\\tradox\\models\\30minute_regressor.pkl",
+      "features_file": "D:\\tradox\\models\\30minute_features.json",
+      "clf_metrics": {
+        "accuracy": 0.46361711139347733,
+        "f1_macro": 0.4427517877481176
+      },
+      "reg_metrics": {
+        "mae": 0.005166437225393881,
+        "rmse": 0.007469034750275061,
+        "directional_accuracy": 0.5947479881406184
+      },
+      "trained_at": "2026-10-04T17:00:52.634804",
+      "rows_trained_on": 78694,
+      "n_features": 107,
+      "version": "20261004_165915"
+    },
+    "day": {
+      "classifier": "D:\\tradox\\models\\day_classifier.pkl",
+      "regressor": "D:\\tradox\\models\\day_regressor.pkl",
+      "features_file": "D:\\tradox\\models\\day_features.json",
+      "clf_metrics": {
+        "accuracy": 0.3860759493670886,
+        "f1_macro": 0.3646489631393053
+      },
+      "reg_metrics": {
+        "mae": 0.02871620497374166,
+        "rmse": 0.03704299620430902,
+        "directional_accuracy": 0.5249648382559775
+      },
+      "trained_at": "2026-08-09T08:05:21.003541",
+      "rows_trained_on": 18960,
+      "n_features": 70,
+      "version": "20260809_080518"
+    }
+  },
+  "updated_at": "2026-10-04T17:00:52.634804"
+}
