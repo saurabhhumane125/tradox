@@ -1,0 +1,12 @@
+rate_limits:
+  heavy_rpm: 30
+  default_rpm: 120
+
+websocket:
+  ping_interval: 20
+  max_connections: 10
+
+response:
+  max_candles: 1000
+  max_news_items: 100
+  max_prediction_history: 500

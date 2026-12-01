@@ -1,0 +1,66 @@
+# Data configuration - all parameters here, never hardcoded
+
+historical:
+  swing:
+    years: 5
+    candle_interval: day
+  intraday:
+    months: 8
+    # Only intervals Upstox API actually supports
+    native_intervals:
+      - 1minute
+      - 30minute
+      - day
+    # Derived by aggregating from 1minute
+    derived_intervals:
+      - 5minute
+      - 15minute
+    # All intervals available to system (native + derived)
+    all_intervals:
+      - 1minute
+      - 5minute
+      - 15minute
+      - 30minute
+      - day
+    # Max candles Upstox allows per 1minute request
+    max_days_per_chunk:
+      1minute: 30
+      30minute: 60
+      day: 365
+
+market_hours:
+  timezone: Asia/Kolkata
+  open_time: "09:15"
+  close_time: "15:30"
+  pre_market_check: "08:30"
+  post_market_flush: "15:45"
+  no_trade_open_minutes: 15
+  no_trade_close_minutes: 15
+
+websocket:
+  reconnect_delay_seconds: 5
+  max_reconnect_attempts: 10
+  heartbeat_interval: 30
+  buffer_size_per_stock: 200
+
+rate_limits:
+  upstox_requests_per_second: 10
+  historical_batch_size: 5
+  historical_delay_seconds: 0.5
+
+database:
+  journal_mode: WAL
+  cache_size: 10000
+  timeout: 30
+
+token:
+  cache_file: D:/tradox/data/cache/upstox_token.json
+  refresh_hour: 8
+  refresh_minute: 30
+
+instruments:
+  master_file: D:/tradox/data/cache/instruments.json
+  refresh_daily: true
+
+price:
+  display_mode: auto   # eod | ltp | auto

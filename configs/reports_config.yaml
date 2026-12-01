@@ -1,0 +1,28 @@
+reports:
+  weekly:
+    enabled: true
+    day_of_week: 6              # 0=Mon..6=Sun (Sunday evening)
+    time_ist: "19:00"
+    output_dir: D:/tradox/data/exports/weekly_reports
+    portfolios: [manual, agent]
+    include_benchmark: NIFTY
+
+  email:
+    enabled: false              # user turns on when SMTP configured
+    smtp_host: smtp.gmail.com
+    smtp_port: 587
+    smtp_user: ""
+    smtp_pass_env: SMTP_PASS    # keep in .env
+    from_addr: ""
+    to_addrs: []
+
+tax:
+  # Indian capital gains rules (FY 2026-27 assumed same as 2025-26 base)
+  stcg_pct: 20.0                # STCG on listed equity (Section 111A)
+  ltcg_pct: 12.5                # LTCG > 1L exempt, above taxed at 12.5%
+  ltcg_exemption_inr: 100000
+  ltcg_holding_days: 365
+  intraday_slab_default_pct: 30 # speculative, add to slab; use 30% as marginal default
+  stt_delivery_pct: 0.1         # both sides delivery
+  stt_intraday_pct: 0.025       # sell side intraday
+  finyear_start_month: 4        # April

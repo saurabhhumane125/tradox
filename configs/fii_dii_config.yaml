@@ -1,0 +1,24 @@
+fii_dii:
+  enabled: true
+  cache_dir: D:/tradox/data/cache/fii_dii
+  refresh_time_ist: "18:30"       # NSE publishes ~6 PM
+  fallback_refresh_ist: "21:00"   # final data
+  history_days: 400               # ~1.5 years
+  request_timeout: 15
+  retry_count: 3
+  retry_delay_sec: 3
+
+sources:
+  primary_cash: https://www.nseindia.com/api/fiidiiTradeReact
+  primary_fno: https://www.nseindia.com/api/fiidiitradelive
+  cookie_bootstrap: https://www.nseindia.com/reports/fii-dii
+  user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+
+features:
+  windows: [1, 3, 5, 10, 20]      # rolling day windows
+  include_derivatives: true
+  include_divergence: true
+  include_sector_rotation: false  # 13I later
+
+storage:
+  db_table: fii_dii_daily

@@ -1,0 +1,65 @@
+monitoring:
+  enabled: true
+  system_health_interval_seconds: 60
+  data_quality_interval_seconds: 300
+  alert_check_interval_seconds: 30
+
+thresholds:
+  cpu_pct: 85
+  ram_pct: 85
+  disk_pct: 90
+  api_latency_ms: 500
+  ws_stale_seconds: 120
+  feature_stale_minutes: 30
+  prediction_stale_minutes: 15
+  news_stale_minutes: 60
+
+alerts:
+  desktop_notifications: true
+  debounce_minutes: 60
+  critical_channels: [desktop, file, db]
+  warning_channels: [file, db]
+  info_channels: [file, db]
+
+retention:
+  logs_days: 30
+  predictions_days: 90
+  health_snapshots_days: 14
+  alerts_days: 60
+
+storage:
+  monitoring_db: D:/tradox/data/monitoring.db
+
+model_monitor:
+  interval_seconds: 900
+  min_samples_for_accuracy: 30
+  accuracy_drop_pct: 5.0
+  directional_baseline:
+    1minute: 0.52
+    5minute: 0.51
+    15minute: 0.50
+    30minute: 0.50
+    day: 0.50
+
+drift:
+  interval_seconds: 3600
+  ks_pvalue_threshold: 0.01
+  psi_threshold: 0.25
+  min_samples: 500
+  consecutive_hits_required: 3
+  features_top_n: 20  
+
+retrain:
+  enabled: true
+  intraday_cron_days: 7
+  swing_cron_days: 14
+  on_drift_trigger: true
+  require_improvement: true
+  min_improvement_pct: 1.0
+  keep_previous_versions: 2
+  timeframes_local: [1minute, 5minute, 15minute, 30minute, day]
+
+mlflow:
+  enabled: true
+  tracking_uri: sqlite:///D:/tradox/mlflow/mlflow.db
+  experiment: tradox_retrain

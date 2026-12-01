@@ -1,0 +1,97 @@
+assistant:
+  enabled: true
+  default_model: qwen2.5:7b-instruct-q4_K_M
+  fast_model: qwen2.5:3b-instruct-q4_K_M
+  vision_model: qwen2.5vl:7b
+  embed_model: nomic-embed-text
+  ollama_host: http://127.0.0.1:11434
+  temperature: 0.3
+  max_tokens: 1024
+  timeout_seconds: 90
+  keep_alive: 5m
+routing:
+  cloud_fallback_enabled: true
+  cloud_provider: groq
+  cloud_model: llama-3.3-70b-versatile
+  route_to_cloud_if_tokens_over: 2000
+safety:
+  read_only_default: false
+  require_confirmation_for:
+  - place_order
+  - close_position
+  - kill_switch
+  block_destructive_via_voice: true
+  max_tools_per_turn: 5
+  session_timeout_minutes: 60
+memory:
+  enabled: true
+  max_turns_in_context: 12
+  persist_sessions: true
+storage:
+  chat_db: D:/tradox/data/assistant.db
+  chroma_dir: D:/tradox/data/chroma
+logging:
+  log_all_tool_calls: true
+  log_all_prompts: false
+voice:
+  enabled: true
+  whisper_model: small
+  whisper_device: auto
+  whisper_compute: int8
+  language: en
+  piper_model_dir: D:/Ollama/piper
+  piper_voice: en_US-lessac-medium
+  audio_sample_rate: 22050
+  max_recording_seconds: 30
+  # NSE vocabulary hint to improve stock-name recognition
+  vocabulary_hint: "RELIANCE TCS HDFC HDFCBANK ICICIBANK INFY SBIN LT ITC BHARTIARTL KOTAKBANK AXISBANK MARUTI ASIANPAINT NIFTY BANKNIFTY BUY SELL portfolio agent stop loss target"
+
+wake_word:
+  enabled: true
+  model: hey_jarvis                       # pretrained openwakeword model
+  threshold: 0.2
+  cooldown_seconds: 3
+  sample_rate: 16000
+  frame_length_ms: 80
+
+alerts:
+  enabled: true
+  poll_interval_seconds: 15
+  keep_days: 7
+  notify_on:
+    - kill_switch_activated
+    - daily_loss_hit
+    - drift_confirmed
+    - agent_executed_trade
+    - fii_dii_extreme
+    - big_news
+  fii_extreme_threshold_cr: 3000
+  news_impact_min: 0.7
+
+personalization:
+  storage_file: D:/tradox/data/user_prefs.json
+  defaults:
+    watchlist: []
+    blacklist_sectors: []
+    risk_profile: moderate            # conservative | moderate | aggressive
+    preferred_timeframes: [day, 15minute]
+    auto_speak_replies: false
+rag:
+  enabled: true
+  chroma_dir: D:/tradox/data/chroma
+  collections:
+    news: news_items
+    decisions: agent_decisions
+    trades: paper_trades
+    predictions: predictions_log
+  index_batch_size: 100
+  reindex_on_startup: false
+  top_k: 5
+  min_similarity: 0.35
+cloud_router:
+  enabled: true
+  provider: groq
+  model: openai/gpt-oss-120b
+  route_if_message_length_over: 300
+  route_if_tools_expected_over: 3
+  fallback_on_local_error: true

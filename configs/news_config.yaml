@@ -1,0 +1,102 @@
+# configs/news_config.yaml
+# Production news engine configuration — free sources only
+
+sources:
+  rss:
+    enabled: true
+    poll_interval_seconds: 60
+    timeout_seconds: 20
+    max_retries: 3
+    feeds:
+      - name: sebi
+        url: https://www.sebi.gov.in/sebirss.xml
+        trust_score: 1.0
+
+      - name: moneycontrol_markets
+        url: https://www.moneycontrol.com/rss/latestnews.xml
+        trust_score: 0.8
+
+      - name: economic_times_markets
+        url: https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms
+        trust_score: 0.8
+
+      - name: livemint_markets
+        url: https://www.livemint.com/rss/markets
+        trust_score: 0.8
+
+  nse:
+    enabled: true
+    poll_interval_seconds: 120
+    url: https://www.nseindia.com/api/corporate-announcements
+    trust_score: 1.0
+
+  bse:
+    enabled: true
+    poll_interval_seconds: 120
+    url: https://www.bseindia.com/corporates/ann.aspx
+    api_url: https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w
+    trust_score: 1.0
+
+  stocktwits:
+    enabled: false
+    poll_interval_seconds: 180
+    trust_score: 0.45
+    symbols_per_cycle: 10
+
+  telegram:
+    enabled: true
+    trust_score: 0.6
+    poll_interval_seconds: 120
+    channels:
+      - stockedgeapp
+      - joinfingrad
+      - Finologyticker
+      - NiftyTraderIn
+      - tradebrainsofficial
+
+  reddit:
+    enabled: false
+    subreddits:
+      - IndianStockMarket
+      - IndianStreetBets
+      - DalalStreetTalks
+    poll_interval_seconds: 300
+    trust_score: 0.4
+    limit_per_sub: 25
+
+deduplication:
+  window_hours: 24
+  similarity_threshold: 0.85
+
+sentiment:
+  local_model: ProsusAI/finbert
+  local_device: cpu
+  high_impact_threshold: 0.7
+  time_decay_hours: 24
+
+llm:
+  enabled: true
+  throttle:
+    min_gap_seconds: 2.0
+  providers:
+    - name: google
+      model: gemini-2.0-flash
+      rpm_limit: 30
+    - name: groq
+      model: openai/gpt-oss-120b
+      rpm_limit: 30
+    - name: groq
+      model: openai/gpt-oss-20b
+      rpm_limit: 30
+  cache_hours: 6
+  batch_size: 5
+  fallback_to_local: true
+
+storage:
+  news_db: D:/tradox/data/news.db
+  cache_dir: D:/tradox/data/cache/news
+
+signal:
+  decay_half_life_hours: 48
+  min_trust_score: 0.4
+  default_score: 0.0

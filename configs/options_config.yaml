@@ -1,0 +1,38 @@
+options:
+  enabled: true
+  cache_dir: D:/tradox/data/cache/options
+  refresh_interval_seconds: 900          # 15 min during market
+  live_index_refresh_seconds: 180        # NIFTY every 3 min
+  history_days: 400
+  request_timeout: 15
+  retry_count: 3
+  retry_delay_sec: 3
+  skip_first_minutes: 30
+  skip_last_minutes: 30
+  min_fno_stocks: [RELIANCE, TCS, HDFCBANK, ICICIBANK, INFY, SBIN, AXISBANK,
+                   KOTAKBANK, LT, BHARTIARTL, ITC, MARUTI, TATAMOTORS, WIPRO,
+                   HCLTECH, ADANIENT, ADANIPORTS, ASIANPAINT, BAJFINANCE,
+                   HINDUNILVR, SUNPHARMA, NTPC, TITAN, POWERGRID, ONGC,
+                   COALINDIA, JSWSTEEL, TATASTEEL, ULTRACEMCO, GRASIM,
+                   BAJAJFINSV, HDFCLIFE, SBILIFE, TECHM, INDUSINDBK,
+                   DRREDDY, DIVISLAB, CIPLA, NESTLEIND, BRITANNIA,
+                   HEROMOTOCO, EICHERMOT, M&M, APOLLOHOSP, BAJAJ-AUTO,
+                   HINDALCO, BPCL, TATACONSUM, SHRIRAMFIN, TRENT, BEL]
+
+sources:
+  index_url: https://www.nseindia.com/api/option-chain-indices
+  stock_url: https://www.nseindia.com/api/option-chain-equities
+  cookie_bootstrap: https://www.nseindia.com/option-chain
+  user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+
+signals:
+  atm_range: 3               # ±3 strikes around ATM
+  pcr_bullish_threshold: 1.3
+  pcr_bearish_threshold: 0.7
+  iv_rank_high: 70
+  iv_rank_low: 30
+  min_notional_cr: 50        # ignore illiquid stocks
+
+storage:
+  db_table_snapshots: options_snapshots
+  db_table_daily: options_daily

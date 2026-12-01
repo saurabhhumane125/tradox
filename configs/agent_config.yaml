@@ -1,0 +1,74 @@
+agent:
+  enabled: true
+  mode: paper
+  loop_interval_seconds: 60
+timeframes:
+  active:
+  - 1minute
+  - 5minute
+  - 15minute
+  - 30minute
+  - day
+  weights:
+    day: 5.0
+    30minute: 3.0
+    15minute: 2.0
+    5minute: 1.0
+    1minute: 0.5
+execution:
+  min_signal_confidence: 0.35
+  min_expected_move_pct: 0.005
+  per_symbol_cooldown_minutes: 30
+  require_confirmation_semi_auto: true
+sizing:
+  risk_per_trade_pct: 0.02
+  max_position_pct: 0.1
+  max_total_exposure_pct: 0.6
+trailing_sl:
+  enabled: true
+  trigger_advance_pct: 0.01
+  step_lock_pct: 0.005
+  never_widen: true
+safety:
+  max_daily_loss_pct: 0.02
+  max_trades_per_day: 10
+  consecutive_loss_cooldown_count: 3
+  consecutive_loss_cooldown_minutes: 30
+  market_shock_breadth_low: 0.3
+  market_shock_breadth_high: 0.7
+  no_trade_first_minutes: 15
+  no_trade_last_minutes: 15
+  kill_switch_emergency_close: false
+sector:
+  enforce_no_duplicate_sector: true
+  max_positions_per_sector: 1
+regime:
+  adx_trending_min: 25
+  adx_ranging_max: 20
+  atr_high_ratio: 0.025
+  atr_low_ratio: 0.008
+  confirmation_indicators_required: 2
+storage:
+  agent_db: D:/tradox/data/agent.db
+logging:
+  log_every_decision: true
+  keep_days: 30
+
+bandit:
+  context_dim: 8
+  alpha: 1.5
+  lambda: 0.1
+  arms:
+    - MOMENTUM
+    - MEAN_REVERSION
+    - MACRO_DEFENSIVE
+    - BREAKOUT_VOLATILITY
+  reward_normalization: tanh
+  min_pulls_before_exploit: 20
+
+leverage:
+  max_intraday: 3.0
+  max_swing: 2.0
+  dd_circuit_breaker_pct: -8.0
+  portfolio_heat_cap_pct: 6.0
+  max_sector_correlation: 0.7

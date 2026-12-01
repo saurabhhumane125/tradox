@@ -1,0 +1,38 @@
+live:
+  enabled: false
+  dry_run: true
+  execution_mode: paper  # paper | live
+  broker: upstox
+
+capital:
+  max_live_capital: 10000
+  scale_after_days: 7
+  scale_multiplier: 2.0
+
+order:
+  max_order_value_inr: 5000
+  default_product: I  # I=intraday, D=delivery, CO=cover
+  default_variety: NORMAL
+  idempotency_ttl_seconds: 300
+  rate_limit_per_second: 20
+  request_timeout_seconds: 15
+  retry_count: 2
+  retry_delay_seconds: 1.0
+
+token:
+  refresh_time_ist: "08:30"
+  cache_file: D:/tradox/data/cache/upstox_token.json
+  alert_on_failure: true
+
+sync:
+  positions_interval_seconds: 30
+  orders_interval_seconds: 15
+  reconcile_on_start: true
+
+safety:
+  block_if_gate_failed: true
+  require_confirmation_first_trade_of_day: true
+  block_on_kill_switch: true
+
+storage:
+  live_db: D:/tradox/data/live_trades.db

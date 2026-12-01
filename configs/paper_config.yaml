@@ -1,0 +1,40 @@
+capital:
+  manual_initial_cash: 100000
+  agent_initial_cash: 100000
+
+execution:
+  slippage_pct: 0.0005
+  brokerage_per_order: 20
+  use_indian_charges: true
+  partial_fill_volume_ratio: 0.10
+
+costs:
+  stt_pct_sell: 0.00025
+  exchange_txn_pct: 0.0000345
+  sebi_pct: 0.000001
+  gst_pct: 0.18
+  stamp_duty_pct_buy: 0.00003
+
+risk:
+  max_open_positions: 5
+  max_position_pct: 0.10
+  max_daily_loss_pct: 0.02
+  risk_per_trade_pct: 0.02
+  min_expected_move_pct: 0.005
+
+market_rules:
+  no_trade_first_minutes: 15
+  no_trade_last_minutes: 15
+  timezone: Asia/Kolkata
+  open_time: "09:15"
+  close_time: "15:30"
+
+agent:
+  enable_agent_trading: false
+  require_confirmation: true
+
+storage:
+  db_path: D:/tradox/data/paper_trades.db
+
+reporting:
+  export_dir: D:/tradox/data/exports

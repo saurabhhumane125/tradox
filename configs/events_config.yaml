@@ -1,0 +1,40 @@
+events:
+  enabled: true
+  cache_dir: D:/tradox/data/cache/events
+  refresh_interval_seconds: 3600         # 1h
+  history_days: 90
+  future_days: 30
+  request_timeout: 15
+  retry_count: 3
+
+  # Static known events (Aug 2026 India)
+  static:
+    budget_dates: ["2027-02-01"]
+    rbi_policy_dates: ["2026-10-01", "2026-12-05", "2027-02-06"]
+    fed_fomc_dates:  ["2026-09-17", "2026-10-29", "2026-12-10", "2027-01-28"]
+
+sector_rotation:
+  enabled: true
+  refresh_interval_seconds: 900
+  windows_days: [1, 5, 20]
+  top_n: 3
+  bottom_n: 3
+
+sources:
+  nse_events_url: https://www.nseindia.com/api/event-calendar
+  nse_corp_actions_url: https://www.nseindia.com/api/corporates-corporateActions
+  nse_all_indices_url: https://www.nseindia.com/api/allIndices
+  cookie_bootstrap: https://www.nseindia.com
+  user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+
+guards:
+  earnings_block_days: 2                 # block trades within N days of earnings
+  earnings_size_reduce_days: 5           # size ×0.5 within N days
+  rbi_block_sectors: [Banking, NBFC, Insurance]
+  budget_block_all_new: true
+  expiry_block_low_conviction: true      # score < 0.7 blocked Thursday
+  min_score_expiry: 0.7
+
+storage:
+  events_table: events_calendar
+  sector_table: sector_returns

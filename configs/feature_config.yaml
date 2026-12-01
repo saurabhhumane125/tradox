@@ -1,0 +1,69 @@
+store:
+  parquet_dir: D:/tradox/data/processed/features
+  latest_rows_memory: 200
+
+engine:
+  compute_on_closed_candle_only: true
+  warmup_rows: 250
+  skip_symbols_without_data: true
+
+intervals:
+  enabled:
+    - 1minute
+    - 5minute
+    - 15minute
+    - 30minute
+    - day
+
+live_source:
+  db_lookback_days:
+    1minute: 10
+    5minute: 20
+    15minute: 40
+    30minute: 90
+    day: 1825
+
+indicators:
+  trend:
+    ema: [9, 21, 50, 200]
+    sma: [20]
+    macd:
+      fast: 12
+      slow: 26
+      signal: 9
+    adx: 14
+
+  momentum:
+    rsi: 14
+    stoch:
+      window: 14
+      smooth: 3
+    roc: [10, 20]
+
+  volatility:
+    atr: 14
+    bollinger:
+      window: 20
+      std: 2
+
+  volume:
+    volume_sma: 20
+    mfi: 14
+    cmf: 20
+
+custom:
+  return_windows: [1, 5, 10, 20]
+  consec_window: 10
+
+patterns:
+  doji_body_ratio_max: 0.1
+  hammer_lower_shadow_min: 2.0
+  hammer_upper_shadow_max: 0.5
+  star_upper_shadow_min: 2.0
+  star_lower_shadow_max: 0.5
+
+validation:
+  close_min: 0
+  volume_min: 0
+  rsi_min: 0
+  rsi_max: 100

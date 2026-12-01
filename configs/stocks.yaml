@@ -1,0 +1,113 @@
+# NIFTY 100 Stocks (Aug 2026 constituents)
+# symbol: exact NSE trading symbol (must match Upstox instrument list)
+# sector: broad sector classification
+# market_cap: large/mid/small
+# tier: 1=NIFTY50, 2=NIFTY100 (extra 50)
+
+universe:
+  phase: 2
+  exchange: NSE
+  stocks:
+    # ============ NIFTY 50 (tier 1) ============
+    - {symbol: RELIANCE,   name: Reliance Industries Ltd,        sector: Energy,         market_cap: large, tier: 1}
+    - {symbol: TCS,        name: Tata Consultancy Services,      sector: IT,             market_cap: large, tier: 1}
+    - {symbol: HDFCBANK,   name: HDFC Bank Ltd,                  sector: Banking,        market_cap: large, tier: 1}
+    - {symbol: BHARTIARTL, name: Bharti Airtel Ltd,              sector: Telecom,        market_cap: large, tier: 1}
+    - {symbol: ICICIBANK,  name: ICICI Bank Ltd,                 sector: Banking,        market_cap: large, tier: 1}
+    - {symbol: INFY,       name: Infosys Ltd,                    sector: IT,             market_cap: large, tier: 1}
+    - {symbol: SBIN,       name: State Bank of India,            sector: Banking,        market_cap: large, tier: 1}
+    - {symbol: HINDUNILVR, name: Hindustan Unilever Ltd,         sector: FMCG,           market_cap: large, tier: 1}
+    - {symbol: ITC,        name: ITC Ltd,                        sector: FMCG,           market_cap: large, tier: 1}
+    - {symbol: LT,         name: Larsen and Toubro Ltd,          sector: Infrastructure, market_cap: large, tier: 1}
+    - {symbol: KOTAKBANK,  name: Kotak Mahindra Bank,            sector: Banking,        market_cap: large, tier: 1}
+    - {symbol: AXISBANK,   name: Axis Bank Ltd,                  sector: Banking,        market_cap: large, tier: 1}
+    - {symbol: ASIANPAINT, name: Asian Paints Ltd,               sector: Consumer,       market_cap: large, tier: 1}
+    - {symbol: MARUTI,     name: Maruti Suzuki India,            sector: Auto,           market_cap: large, tier: 1}
+    - {symbol: SUNPHARMA,  name: Sun Pharmaceutical,             sector: Pharma,         market_cap: large, tier: 1}
+    - {symbol: TITAN,      name: Titan Company Ltd,              sector: Consumer,       market_cap: large, tier: 1}
+    - {symbol: BAJFINANCE, name: Bajaj Finance Ltd,              sector: NBFC,           market_cap: large, tier: 1}
+    - {symbol: WIPRO,      name: Wipro Ltd,                      sector: IT,             market_cap: large, tier: 1}
+    - {symbol: NESTLEIND,  name: Nestle India Ltd,               sector: FMCG,           market_cap: large, tier: 1}
+    - {symbol: ULTRACEMCO, name: UltraTech Cement,               sector: Cement,         market_cap: large, tier: 1}
+    - {symbol: POWERGRID,  name: Power Grid Corp,                sector: Power,          market_cap: large, tier: 1}
+    - {symbol: NTPC,       name: NTPC Ltd,                       sector: Power,          market_cap: large, tier: 1}
+    - {symbol: ONGC,       name: Oil and Natural Gas Corp,       sector: Energy,         market_cap: large, tier: 1}
+    - {symbol: COALINDIA,  name: Coal India Ltd,                 sector: Mining,         market_cap: large, tier: 1}
+    - {symbol: HCLTECH,    name: HCL Technologies,               sector: IT,             market_cap: large, tier: 1}
+    - {symbol: TATAMOTORS, name: Tata Motors Limited,            sector: Auto,           market_cap: large, tier: 1}
+    - {symbol: TATASTEEL,  name: Tata Steel Ltd,                 sector: Metal,          market_cap: large, tier: 1}
+    - {symbol: JSWSTEEL,   name: JSW Steel Ltd,                  sector: Metal,          market_cap: large, tier: 1}
+    - {symbol: HINDALCO,   name: Hindalco Industries,            sector: Metal,          market_cap: large, tier: 1}
+    - {symbol: ADANIENT,   name: Adani Enterprises,              sector: Conglomerate,   market_cap: large, tier: 1}
+    - {symbol: ADANIPORTS, name: Adani Ports and SEZ,            sector: Infrastructure, market_cap: large, tier: 1}
+    - {symbol: BAJAJFINSV, name: Bajaj Finserv Ltd,              sector: NBFC,           market_cap: large, tier: 1}
+    - {symbol: BPCL,       name: Bharat Petroleum Corp,          sector: Energy,         market_cap: large, tier: 1}
+    - {symbol: BRITANNIA,  name: Britannia Industries,           sector: FMCG,           market_cap: large, tier: 1}
+    - {symbol: CIPLA,      name: Cipla Ltd,                      sector: Pharma,         market_cap: large, tier: 1}
+    - {symbol: DIVISLAB,   name: Divis Laboratories,             sector: Pharma,         market_cap: large, tier: 1}
+    - {symbol: DRREDDY,    name: Dr Reddys Laboratories,         sector: Pharma,         market_cap: large, tier: 1}
+    - {symbol: EICHERMOT,  name: Eicher Motors Ltd,              sector: Auto,           market_cap: large, tier: 1}
+    - {symbol: GRASIM,     name: Grasim Industries,              sector: Cement,         market_cap: large, tier: 1}
+    - {symbol: HDFCLIFE,   name: HDFC Life Insurance,            sector: Insurance,      market_cap: large, tier: 1}
+    - {symbol: HEROMOTOCO, name: Hero MotoCorp Ltd,              sector: Auto,           market_cap: large, tier: 1}
+    - {symbol: INDUSINDBK, name: IndusInd Bank Ltd,              sector: Banking,        market_cap: large, tier: 1}
+    - {symbol: M&M,        name: Mahindra and Mahindra,          sector: Auto,           market_cap: large, tier: 1}
+    - {symbol: SBILIFE,    name: SBI Life Insurance,             sector: Insurance,      market_cap: large, tier: 1}
+    - {symbol: SHRIRAMFIN, name: Shriram Finance Ltd,            sector: NBFC,           market_cap: large, tier: 1}
+    - {symbol: TECHM,      name: Tech Mahindra Ltd,              sector: IT,             market_cap: large, tier: 1}
+    - {symbol: TRENT,      name: Trent Ltd,                      sector: Retail,         market_cap: large, tier: 1}
+    - {symbol: APOLLOHOSP, name: Apollo Hospitals,               sector: Healthcare,     market_cap: large, tier: 1}
+    - {symbol: BEL,        name: Bharat Electronics,             sector: Defence,        market_cap: large, tier: 1}
+    - {symbol: TATACONSUM, name: Tata Consumer Products,         sector: FMCG,           market_cap: large, tier: 1}
+    - {symbol: BAJAJ-AUTO, name: Bajaj Auto Ltd,                 sector: Auto,           market_cap: large, tier: 1}
+
+    # ============ NIFTY NEXT 50 (tier 2) ============
+    - {symbol: ABB,           name: ABB India Ltd,                    sector: Capital Goods,     market_cap: large, tier: 2}
+    - {symbol: ADANIGREEN,    name: Adani Green Energy,               sector: Renewable,         market_cap: large, tier: 2}
+    - {symbol: ADANIPOWER,    name: Adani Power Ltd,                  sector: Power,             market_cap: large, tier: 2}
+    - {symbol: AMBUJACEM,     name: Ambuja Cements Ltd,               sector: Cement,            market_cap: large, tier: 2}
+    - {symbol: BAJAJHLDNG,    name: Bajaj Holdings Investment,        sector: NBFC,              market_cap: large, tier: 2}
+    - {symbol: BANKBARODA,    name: Bank of Baroda,                   sector: Banking,           market_cap: large, tier: 2}
+    - {symbol: BERGEPAINT,    name: Berger Paints India,              sector: Consumer,          market_cap: large, tier: 2}
+    - {symbol: BOSCHLTD,      name: Bosch Ltd,                        sector: Auto,              market_cap: large, tier: 2}
+    - {symbol: CANBK,         name: Canara Bank,                      sector: Banking,           market_cap: large, tier: 2}
+    - {symbol: CHOLAFIN,      name: Cholamandalam Investment,         sector: NBFC,              market_cap: large, tier: 2}
+    - {symbol: COLPAL,        name: Colgate Palmolive India,          sector: FMCG,              market_cap: large, tier: 2}
+    - {symbol: DABUR,         name: Dabur India Ltd,                  sector: FMCG,              market_cap: large, tier: 2}
+    - {symbol: DLF,           name: DLF Ltd,                          sector: Realty,            market_cap: large, tier: 2}
+    - {symbol: DMART,         name: Avenue Supermarts,                sector: Retail,            market_cap: large, tier: 2}
+    - {symbol: GAIL,          name: GAIL India Ltd,                   sector: Energy,            market_cap: large, tier: 2}
+    - {symbol: GODREJCP,      name: Godrej Consumer Products,         sector: FMCG,              market_cap: large, tier: 2}
+    - {symbol: HAVELLS,       name: Havells India Ltd,                sector: Consumer,          market_cap: large, tier: 2}
+    - {symbol: HAL,           name: Hindustan Aeronautics,            sector: Defence,           market_cap: large, tier: 2}
+    - {symbol: ICICIGI,       name: ICICI Lombard General Insurance,  sector: Insurance,         market_cap: large, tier: 2}
+    - {symbol: ICICIPRULI,    name: ICICI Prudential Life,            sector: Insurance,         market_cap: large, tier: 2}
+    - {symbol: INDIGO,        name: InterGlobe Aviation,              sector: Aviation,          market_cap: large, tier: 2}
+    - {symbol: IOC,           name: Indian Oil Corp,                  sector: Energy,            market_cap: large, tier: 2}
+    - {symbol: IRCTC,         name: IRCTC Ltd,                        sector: Travel,            market_cap: large, tier: 2}
+    - {symbol: JINDALSTEL,    name: Jindal Steel & Power,             sector: Metal,             market_cap: large, tier: 2}
+    - {symbol: LICI,          name: Life Insurance Corp,              sector: Insurance,         market_cap: large, tier: 2}
+    - {symbol: MARICO,        name: Marico Ltd,                       sector: FMCG,              market_cap: large, tier: 2}
+    - {symbol: MOTHERSON,     name: Samvardhana Motherson,            sector: Auto,              market_cap: large, tier: 2}
+    - {symbol: MUTHOOTFIN,    name: Muthoot Finance Ltd,              sector: NBFC,              market_cap: large, tier: 2}
+    - {symbol: NAUKRI,        name: Info Edge India,                  sector: Internet,          market_cap: large, tier: 2}
+    - {symbol: PFC,           name: Power Finance Corp,               sector: NBFC,              market_cap: large, tier: 2}
+    - {symbol: PIDILITIND,    name: Pidilite Industries,              sector: Consumer,          market_cap: large, tier: 2}
+    - {symbol: PNB,           name: Punjab National Bank,             sector: Banking,           market_cap: large, tier: 2}
+    - {symbol: RECLTD,        name: REC Ltd,                          sector: NBFC,              market_cap: large, tier: 2}
+    - {symbol: SIEMENS,       name: Siemens Ltd,                      sector: Capital Goods,     market_cap: large, tier: 2}
+    - {symbol: SRF,           name: SRF Ltd,                          sector: Chemicals,         market_cap: large, tier: 2}
+    - {symbol: TATAPOWER,     name: Tata Power Ltd,                   sector: Power,             market_cap: large, tier: 2}
+    - {symbol: TORNTPHARM,    name: Torrent Pharmaceuticals,          sector: Pharma,            market_cap: large, tier: 2}
+    - {symbol: TVSMOTOR,      name: TVS Motor Company,                sector: Auto,              market_cap: large, tier: 2}
+    - {symbol: UBL,           name: United Breweries Ltd,             sector: Beverages,         market_cap: large, tier: 2}
+    - {symbol: VBL,           name: Varun Beverages Ltd,              sector: Beverages,         market_cap: large, tier: 2}
+    - {symbol: VEDL,          name: Vedanta Ltd,                      sector: Metal,             market_cap: large, tier: 2}
+    - {symbol: ZOMATO,        name: Zomato Ltd,                       sector: Internet,          market_cap: large, tier: 2}
+    - {symbol: ZYDUSLIFE,     name: Zydus Lifesciences,               sector: Pharma,            market_cap: large, tier: 2}
+    - {symbol: LODHA,         name: Macrotech Developers,             sector: Realty,            market_cap: large, tier: 2}
+    - {symbol: JIOFIN,        name: Jio Financial Services,           sector: NBFC,              market_cap: large, tier: 2}
+    - {symbol: POLYCAB,       name: Polycab India Ltd,                sector: Cables,            market_cap: large, tier: 2}
+    - {symbol: INDUSTOWER,    name: Indus Towers Ltd,                 sector: Telecom,           market_cap: large, tier: 2}
+    - {symbol: IRFC,          name: Indian Railway Finance,           sector: NBFC,              market_cap: large, tier: 2}
+    - {symbol: CGPOWER,       name: CG Power & Industrial,            sector: Capital Goods,     market_cap: large, tier: 2}
